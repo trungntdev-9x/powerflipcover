@@ -37,4 +37,4 @@ We may update our Privacy Policy from time to time. Any updates will be posted o
 
 ## 5. Contact Us
 If you have any questions or suggestions about this Privacy Policy, please contact us at:
-* **Email:** [Email của bạn hoặc thông tin liên hệ của bạn]
+* **Email:** trungntdev@gmail.com
